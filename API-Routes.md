@@ -1,11 +1,11 @@
 * /profile
   * GET: List of user profiles
   * POST: Create new Profile
-* /profile/:id
-  * GET: Details for single profile
-  * POST: Update Profile
-  * PUT/PATCH: Update Profile
-  * DELETE: Delete Profile (and user)
+  * /profile/:id
+    * GET: Details for single profile
+    * POST: Update Profile
+    * PUT/PATCH: Update Profile
+    * DELETE: Delete Profile (and user)
 * /mentee
   * GET: List of mentees
   * POST: Create new Mentee
