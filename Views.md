@@ -1,0 +1,15 @@
+A list of all the required views for MVP of this project:
+
+1. /			(home)
+2. /code-of-conduct	(code of conduct and user expectations)
+3. /about			(about page with details of the program and PuPPy)
+4. /contributors		(page with contributor profiles)
+5. /signup/mentee	(mentee signup view)
+6. /signup/mentor	(mentor signup view)
+7. /profile			(private profile view)
+8. /profile/edit	(edit profile view)
+9. /:username		(public profile view)
+10. /pairing/:pairing_id	(pairing detail view)
+11. /pairing/:pairing_id/respond/		(pairing respond view)
+12. /pairing/:pairing_id/discontinue	(discontinue pairing view)
+13. /pairing/request/:mentee_id/:mentor_id	(pairing request view)
