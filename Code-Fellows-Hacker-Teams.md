@@ -4,6 +4,7 @@
 2. Robyn
 3. [Julie](https://github.com/jem1031)
 4. Braulio
+5. Andrii Glukhyi
 
 ## Team Patricia
 -----------------
