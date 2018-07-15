@@ -17,7 +17,7 @@
 * /mentor
   * GET: List of mentors
   * POST: Create new Mentor
-* /mentee/:id
+* /mentor/:id
   * GET: Details for single Mentor
   * POST: Update Mentor
   * PUT/PATCH: Update Mentor
