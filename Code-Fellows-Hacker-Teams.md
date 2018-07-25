@@ -1,6 +1,6 @@
 Administrator: [Ted Callahan](https://github.com/CCallahanIV)
 Mentors:
-1. Justin Hernandez [https://github.com/justinhernandez]
+1. (Justin Hernandez)[https://github.com/justinhernandez]
 
 ## Team One
 1. [Dave Snowberger](https://github.com/dsnowb) (Lead)
