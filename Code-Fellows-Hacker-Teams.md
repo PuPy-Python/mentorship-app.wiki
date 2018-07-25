@@ -1,3 +1,7 @@
+Administrator: [Ted Callahan](https://github.com/CCallahanIV)
+Mentors:
+1. Justin Hernandez [https://github.com/justinhernandez]
+
 ## Team One
 1. [Dave Snowberger](https://github.com/dsnowb) (Lead)
 2. [Tyler Peek](https://github.com/tpeek)
@@ -8,7 +12,7 @@
 
 ## Team Two
 1. [Patricia Raftery](https://github.com/Patricia888) (Lead)
-2. Ramon 
-3. Shannon
-4. Madison
-5. Jesse
+2. [Ramon Mendoza](https://github.com/brickfaced)
+3. [Shannon Tully](https://github.com/ShannonTully)
+4. [Madison Stankevich](https://github.com/madison-stankevich)
+5. [Jesse Klein](https://github.com/jesseklein406)
