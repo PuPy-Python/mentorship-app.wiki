@@ -1,5 +1,4 @@
 ## Team One
---------------
 1. Dave (Lead)
 2. Tyler
 3. Robyn
@@ -8,7 +7,6 @@
 6. Andrii Glukhyi
 
 ## Team Two
------------------
 1. Patricia (Lead)
 2. Ramon
 3. Shannon
