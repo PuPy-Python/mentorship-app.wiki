@@ -8,4 +8,4 @@ Welcome to the mentorship-app wiki!
 ## Documentation
 
 * [API]()
-* [Code Fellows Hacker Teams]()
+* [Code Fellows Volunteers]()
