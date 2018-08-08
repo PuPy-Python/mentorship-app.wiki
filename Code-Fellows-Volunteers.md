@@ -1,4 +1,4 @@
-Administrator: [Ted Callahan](https://github.com/CCallahanIV)
+Sponsor: [Ted Callahan](https://github.com/CCallahanIV)
 
 Mentors:
 1. [Justin Hernandez](https://github.com/justinhernandez)
