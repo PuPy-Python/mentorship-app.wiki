@@ -19,4 +19,5 @@ Mentors:
 * [Tyler Peek](https://github.com/tpeek)
 * [Peter K](https://github.com/seattlechem)
 * [Steve Starwalt](https://github.com/steveflys)
+* [Johnny O'Donnell](https://github.com/johnnyodonnell)
 
