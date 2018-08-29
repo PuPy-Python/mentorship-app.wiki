@@ -1,6 +1,7 @@
 Sponsor: [Ted Callahan](https://github.com/CCallahanIV)
 
 Mentors:
+* [Caroylyn Kollstedt](https://github.com/CarolynKollstedt)
 * [Justin Hernandez](https://github.com/justinhernandez)
 
 ## Volunteers
