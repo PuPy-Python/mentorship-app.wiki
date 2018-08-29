@@ -9,3 +9,8 @@ Welcome to the mentorship-app wiki!
 
 * [API]()
 * [Code Fellows Volunteers](Code-Fellows-Volunteers)
+
+## Building Skills
+
+* [Creating an Issue]()
+* [Creating a Pull Request]()
